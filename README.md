@@ -2,6 +2,12 @@
 
 A Laravel web app for reporting safety incidents, keeping emergency contacts and finding support services. Built for CSE470 at BRAC University.
 
+## Demo
+
+[![Watch the demo video](https://img.youtube.com/vi/eRVuUWrhGGo/hqdefault.jpg)](https://www.youtube.com/watch?v=eRVuUWrhGGo)
+
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=eRVuUWrhGGo)
+
 ## Features
 
 **For users**
