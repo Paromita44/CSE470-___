@@ -24,9 +24,17 @@ A Laravel web app for reporting safety incidents, keeping emergency contacts and
 
 ## Screenshots
 
-| Registration | Edit profile | Report an incident |
-|---|---|---|
-| ![Registration form](docs/screenshots/registration.png) | ![Edit profile form](docs/screenshots/profile.png) | ![Incident report form](docs/screenshots/report-incident.png) |
+| User dashboard | Report an incident |
+|---|---|
+| ![User dashboard](docs/screenshots/dashboard.png) | ![Incident report form](docs/screenshots/report-incident.png) |
+
+| Support directory | Admin dashboard |
+|---|---|
+| ![Support directory](docs/screenshots/support-directory.png) | ![Admin dashboard](docs/screenshots/admin-dashboard.png) |
+
+| AI insights | Manage support contacts |
+|---|---|
+| ![AI classification of incident reports](docs/screenshots/ai-insights.png) | ![Admin support contact list](docs/screenshots/manage-contacts.png) |
 
 ## How the AI triage works
 
