@@ -66,7 +66,7 @@ class SupportContactController extends Controller
             abort(403);
         }
 
-        return view('admin.support-contacts.create');
+        return redirect()->route('admin.support-contacts.index');
     }
 
     public function store(Request $request)
@@ -124,7 +124,7 @@ class SupportContactController extends Controller
             'website' => 'nullable|url|max:255'
         ]);
 
-        $supportContact->update($request->all());
+        $supportContact->update(array_merge($request->all(), ['is_verified' => $request->boolean('is_verified'), 'is_active' => $request->boolean('is_active')]));
 
         return redirect()->route('admin.support-contacts.index')
                         ->with('success', 'Support contact updated successfully!');

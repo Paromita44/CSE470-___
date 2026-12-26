@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="d-flex flex-column align-items-center justify-content-start"
-     style="min-height: 100vh; background-image: url('{{ asset('images/Background.jpg') }}'); background-size: cover; background-position: center;">
+     style="min-height: 100vh; background-image: url('{{ asset('background.jpg') }}'); background-size: cover; background-position: center;">
 
     <a href="{{ route('home') }}" class="btn btn-secondary"
        style="position: absolute; top: 10px; left: 10px; padding: 10px 20px; font-size: 14px; display: flex; align-items: center; background-color: transparent; border: none; color: #000; text-decoration: none;">

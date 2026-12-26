@@ -391,7 +391,7 @@
                     <input type="url" name="website" style="width: 100%; padding: 10px; border: 2px solid #ddd; border-radius: 8px;" placeholder="https://example.org">
                 </div>
                 <div style="display: flex; align-items: center; gap: 10px;">
-                    <input type="checkbox" name="is_verified" id="is_verified" style="transform: scale(1.2);">
+                    <input type="checkbox" name="is_verified" value="1" id="is_verified" style="transform: scale(1.2);">
                     <label for="is_verified" style="margin: 0; font-weight: 600;">Mark as Verified</label>
                 </div>
             </div>

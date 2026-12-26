@@ -221,17 +221,17 @@
             <select name="status" class="filter-select">
                 <option value="">Any Status</option>
                 @foreach(['open','under_review','resolved'] as $s)
-                    <option value="{{ $s }}" @selected(request('status')===$s)>
+                    <option value="{{ $s }}" {{ (request('status')===$s) ? 'selected' : '' }}>
                         {{ ucfirst(str_replace('_',' ',$s)) }}
                     </option>
                 @endforeach
             </select>
 
             <label class="filter-checkbox">
-                <input type="checkbox" name="flagged" value="1" @checked(request('flagged'))> Flagged Only
+                <input type="checkbox" name="flagged" value="1" {{ (request('flagged')) ? 'checked' : '' }}> Flagged Only
             </label>
             <label class="filter-checkbox">
-                <input type="checkbox" name="anonymous" value="1" @checked(request('anonymous'))> Anonymous Only
+                <input type="checkbox" name="anonymous" value="1" {{ (request('anonymous')) ? 'checked' : '' }}> Anonymous Only
             </label>
 
             <button type="submit" class="filter-btn">
@@ -266,7 +266,7 @@
                 <tbody>
                     @forelse($reports as $r)
                         <tr>
-                            <td><strong>#{{ $r->id }}</strong></td>
+                            <td><a href="{{ route('admin.reports.show', $r) }}" style="color:#fff; font-weight:700;">#{{ $r->id }}</a></td>
                             <td>
                                 {{ $r->incident_time ? \Carbon\Carbon::parse($r->incident_time)->format('M d, Y H:i')
                                                      : $r->created_at->format('M d, Y H:i') }}
@@ -296,7 +296,7 @@
                                         @csrf @method('PATCH')
                                         <select name="status" class="status-select" onchange="this.form.submit()">
                                             @foreach(['open','under_review','resolved'] as $s)
-                                                <option value="{{ $s }}" @selected($r->status===$s)>
+                                                <option value="{{ $s }}" {{ ($r->status===$s) ? 'selected' : '' }}>
                                                     {{ ucfirst(str_replace('_',' ',$s)) }}
                                                 </option>
                                             @endforeach

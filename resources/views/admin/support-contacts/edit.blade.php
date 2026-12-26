@@ -164,13 +164,6 @@
                 💾 Save Changes
             </button>
 
-            {{-- Optional: quick delete --}}
-            <form method="POST" action="{{ route('admin.support-contacts.destroy', $supportContact) }}"
-                  onsubmit="return confirm('Delete this contact? This cannot be undone.')">
-                @csrf
-                @method('DELETE')
-                <button type="submit" class="btn btn-danger">🗑️ Delete</button>
-            </form>
 
             <a href="{{ route('admin.support-contacts.index') }}" class="btn btn-secondary">Cancel</a>
         </div>

@@ -3,7 +3,7 @@
 @section('title', 'Login')
 
 @section('content')
-<div class="d-flex flex-column align-items-center justify-content-start" style="height: 100vh; background-image: url('{{ asset('images/Background.jpg') }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+<div class="d-flex flex-column align-items-center justify-content-start" style="height: 100vh; background-image: url('{{ asset('background.jpg') }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
 
     <!-- "Back to Home" Button at the top left of the background -->
     <a href="{{ route('home') }}" class="btn btn-secondary" style="position: absolute; top: 10px; left: 10px; padding: 10px 20px; font-size: 14px; display: flex; align-items: center; background-color: transparent; border: none; color: #000; text-decoration: none;">

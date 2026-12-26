@@ -3,7 +3,7 @@
 @section('title', 'Women’s Safety & Emergency Support Platform')
 
 @section('content')
-<div class="d-flex flex-column align-items-center justify-content-start" style="height: 100vh; background-image: url('{{ asset('images/Background.jpg') }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+<div class="d-flex flex-column align-items-center justify-content-start" style="height: 100vh; background-image: url('{{ asset('background.jpg') }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
 
     <!-- Box for the Welcome Text -->
     <div class="content-box text-center bg-light bg-opacity-75 p-4 rounded shadow" style="max-width: 100%; width: 100%; margin-bottom: 20px; text-align: center;">

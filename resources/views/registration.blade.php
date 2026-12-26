@@ -6,7 +6,7 @@
 <style>
     .auth-bg{
         min-height:100vh;
-        background-image:url('{{ asset('images/Background.jpg') }}');
+        background-image:url('{{ asset('background.jpg') }}');
         background-size:cover;background-position:center;background-repeat:no-repeat;
         display:flex;align-items:flex-start;justify-content:center;padding:40px 16px;position:relative;
     }

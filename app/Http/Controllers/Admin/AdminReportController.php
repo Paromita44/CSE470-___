@@ -12,7 +12,7 @@ class AdminReportController extends Controller
     {
         $q = IncidentReport::with('user');
         if ($r->filled('start_date') && $r->filled('end_date'))
-            $q->whereBetween('occurred_at', [$r->start_date, $r->end_date]);
+            $q->whereBetween('incident_time', [$r->start_date.' 00:00:00', $r->end_date.' 23:59:59']);
         if ($r->filled('location')) $q->where('location','like',"%{$r->location}%");
         if ($r->filled('status'))   $q->where('status',$r->status);
         if ($r->boolean('flagged')) $q->where('flagged',1);
