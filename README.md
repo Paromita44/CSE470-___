@@ -1,6 +1,6 @@
 # Women's Safety & Emergency Support Platform
 
-A Laravel web app for reporting safety incidents, keeping emergency contacts and finding support services. Built for CSE470 at BRAC University.
+A Laravel web app for reporting safety incidents, keeping emergency contacts and finding support services. Designed and built individually by Paromita Paul Katha for CSE470 at BRAC University.
 
 ## Demo
 
@@ -66,3 +66,14 @@ php artisan queue:work --queue=ai,default   # in a second terminal
 ```
 
 To send the weekly alert manually, run `php artisan alerts:weekly`.
+
+## My role
+
+I built this project on my own, including the database design, user and admin pages, email OTP verification, AI triage and weekly safety alerts.
+
+## Limitations and future work
+
+- The AI triage hasn't been evaluated against human-labelled reports, so admins should review its results.
+- Every user gets the same weekly alert. Alerts based on each user's area would be more useful.
+- Locations are typed as free text, so different spellings of the same area are counted separately. A map or a fixed list of areas would fix this.
+- There are no automated tests for the main features yet.
